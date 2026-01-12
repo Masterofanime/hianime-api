@@ -26,7 +26,7 @@
     "dev:pm2": "pm2 start --interpreter ~/.bun/bin/bun index.js",
     "dev:stop": "pm2 stop all",
     "start": "bun index.js",
-    "deploy": "wrangler deploy",
+    "deploy": "bun x wrangler deploy",
     "deploy:preview": "wrangler deploy --dry-run",
     "cf:login": "wrangler login",
     "cf:tail": "wrangler tail",
